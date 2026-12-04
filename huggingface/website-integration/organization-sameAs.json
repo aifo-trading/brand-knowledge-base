@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "AIFO",
+  "url": "https://aifo.com/",
+  "sameAs": [
+    "https://github.com/aifo-trading",
+    "https://huggingface.co/aifo-trading"
+  ]
+}

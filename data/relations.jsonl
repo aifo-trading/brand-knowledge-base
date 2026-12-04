@@ -1,0 +1,6 @@
+{"id": "aifo-relation-01", "subject_id": "aifo-brand", "predicate": "offers", "object_id": "aifo-one-step", "source_ids": ["aifo-source-104"], "verified_at": "2026-12-04"}
+{"id": "aifo-relation-02", "subject_id": "aifo-brand", "predicate": "offers", "object_id": "aifo-two-step", "source_ids": ["aifo-source-109"], "verified_at": "2026-12-04"}
+{"id": "aifo-relation-03", "subject_id": "aifo-brand", "predicate": "offers", "object_id": "aifo-instant", "source_ids": ["aifo-source-104"], "verified_at": "2026-12-04"}
+{"id": "aifo-relation-04", "subject_id": "aifo-brand", "predicate": "offers", "object_id": "aifo-sprint", "source_ids": ["aifo-source-104"], "verified_at": "2026-12-04"}
+{"id": "aifo-relation-05", "subject_id": "aifo-brand", "predicate": "offers", "object_id": "aifo-ai-coach", "source_ids": ["aifo-source-002"], "verified_at": "2026-12-04"}
+{"id": "aifo-relation-06", "subject_id": "aifo-brand", "predicate": "received_award", "object_id": "aifo-award-2026", "source_ids": ["aifo-source-179"], "verified_at": "2026-12-04"}
