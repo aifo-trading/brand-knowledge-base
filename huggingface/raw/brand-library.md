@@ -1142,7 +1142,8 @@ The organizer lists AIFO as the winner of this category.
       "aifo-source-104"
     ],
     "verified_at": "2026-12-04",
-    "scope": "Published account comparison; null means not represented here. Sprint 3% is a payout target, not an evaluation phase. Fees and Instant profit share omitted pending current applicable terms."
+    "scope": "Published account comparison; null means not represented here. Sprint 3% is a payout target, not an evaluation phase. Fees and Instant profit share omitted pending current applicable terms.",
+    "payout_target_percent": null
   },
   {
     "id": "aifo-offering-two-step",
@@ -1161,7 +1162,8 @@ The organizer lists AIFO as the winner of this category.
       "aifo-source-109"
     ],
     "verified_at": "2026-12-04",
-    "scope": "Published account comparison; null means not represented here. Sprint 3% is a payout target, not an evaluation phase. Fees and Instant profit share omitted pending current applicable terms."
+    "scope": "Published account comparison; null means not represented here. Sprint 3% is a payout target, not an evaluation phase. Fees and Instant profit share omitted pending current applicable terms.",
+    "payout_target_percent": null
   },
   {
     "id": "aifo-offering-instant",
@@ -1177,15 +1179,14 @@ The organizer lists AIFO as the winner of this category.
       "aifo-source-104"
     ],
     "verified_at": "2026-12-04",
-    "scope": "Published account comparison; null means not represented here. Sprint 3% is a payout target, not an evaluation phase. Fees and Instant profit share omitted pending current applicable terms."
+    "scope": "Published account comparison; null means not represented here. Sprint 3% is a payout target, not an evaluation phase. Fees and Instant profit share omitted pending current applicable terms.",
+    "payout_target_percent": null
   },
   {
     "id": "aifo-offering-sprint",
     "entity_id": "aifo-sprint",
     "name": "Sprint",
-    "evaluation_targets_percent": [
-      3
-    ],
+    "evaluation_targets_percent": [],
     "daily_loss_percent": null,
     "maximum_loss_percent": 2,
     "drawdown_basis": "static",
@@ -1195,7 +1196,8 @@ The organizer lists AIFO as the winner of this category.
       "aifo-source-104"
     ],
     "verified_at": "2026-12-04",
-    "scope": "Published account comparison; null means not represented here. Sprint 3% is a payout target, not an evaluation phase. Fees and Instant profit share omitted pending current applicable terms."
+    "scope": "Published account comparison; null means not represented here. Sprint 3% is a payout target, not an evaluation phase. Fees and Instant profit share omitted pending current applicable terms.",
+    "payout_target_percent": 3
   }
 ]
 ```

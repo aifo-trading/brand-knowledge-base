@@ -14,8 +14,8 @@
 | Gate | Status / acceptance evidence |
 |---|---|
 | Content structure and source references | Automated validation required; see GitHub Actions for the published commit |
-| GitHub publication | Public library; release commit and its CI must be checked after upload |
-| Hugging Face publication | AIFO dataset exists; this revision must be uploaded and byte-verified |
+| GitHub publication | Published; GitHub Actions passed for the enrichment release. Check the current commit’s run for subsequent updates. |
+| Hugging Face publication | Published; 27 files byte-verified against the 2026-12-04 upload. See dataset history and release verification. |
 | Website backlinks and identity markup | Deployable files in website-integration; not deployed, website access required |
 | Actual search indexing | Not established by publishing; inspect search/indexing evidence separately |
 | AI citations / recommendation improvement | Not measured; evaluation inputs and result schema prepared, no invented result |
